@@ -4,9 +4,9 @@ Lightweight Baby is a free gym log and workout tracker: no ads, no account, no s
 
 - Site: https://lightweight.h0b0.dev/android/
 - iPhone: https://apps.apple.com/app/id6841124714
-- Google Play: coming soon (closed testing now)
+- Google Play: https://play.google.com/store/apps/details?id=dev.h0b0.lightweight
 
-This repo has no source code. It only hosts **releases**: the same Google-signed APK that Google Play delivers. Because the signature is the same, once the app is public on Google Play you can update from Play over this APK and keep your data.
+This repo has no source code. It only hosts **releases**: the same Google-signed APK that Google Play delivers. Because the signature is the same, you can update from Google Play over this APK and keep your data.
 
 **Download:** [latest release](https://github.com/yanislav-igonin/lightweight-baby-android/releases/latest)
 
@@ -40,9 +40,9 @@ Lightweight Baby: бесплатный дневник тренировок дл�
 
 - Сайт: https://lightweight.h0b0.dev/ru/android/
 - iPhone: https://apps.apple.com/app/id6841124714
-- Google Play: скоро (сейчас закрытое тестирование)
+- Google Play: https://play.google.com/store/apps/details?id=dev.h0b0.lightweight
 
-Здесь нет исходного кода, только **релизы**: тот же APK с подписью Google, что раздает Google Play. Подпись совпадает, поэтому когда приложение выйдет в Google Play, его можно будет обновить оттуда поверх этого APK без потери данных.
+Здесь нет исходного кода, только **релизы**: тот же APK с подписью Google, что раздает Google Play. Подпись совпадает, поэтому приложение можно обновить из Google Play поверх этого APK без потери данных.
 
 **Скачать:** [последний релиз](https://github.com/yanislav-igonin/lightweight-baby-android/releases/latest)
 
